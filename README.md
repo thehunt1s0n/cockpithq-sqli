@@ -8,6 +8,5 @@ The command inserts the `collection` argument directly into an SQL query. The is
 
 The `db` argument also needs validation to prevent path traversal.
 
-See [Technical Analysis](docs/technical-analysis.md) and [Remediation](docs/remediation.md).
+See [Walkthrough](docs/walkthrough.md).
 
-This repository omits credentials, password hashes, and reusable exploit payloads.
