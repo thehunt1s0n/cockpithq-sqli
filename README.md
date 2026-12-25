@@ -13,6 +13,7 @@ Evidence:
 
 ## Affected Components
 
+Affected version: ![v 2.14.1](https://github.com/Cockpit-HQ)
 	• Endpoint: POST /system/tower/exec
 	• Access control: superadmin role required (confirmed by application access rules)
 	• Underlying command: tower system:fix-mongolite-collection-json <database> <collection>
