@@ -11,6 +11,17 @@ Evidence:
 
 ![Evidence](evidence/image8.png)
 
+### Disclosure & Acknowledgment
+
+An email reporting this vulnerability was sent to the Cockpit developers on October 30, 2026, following the project's [Security Policy](https://github.com/Cockpit-HQ/Cockpit/security).
+
+The issue was subsequently remediated by the developer. However, I was not credited or acknowledged as the vulnerability finder.
+
+Proof:
+
+![Evidence2](evidence/image9.png)
+
+
 ## Affected Components
 
 Affected version: [v2.14.1](https://github.com/Cockpit-HQ/Cockpit)
@@ -29,12 +40,3 @@ Affected version: [v2.14.1](https://github.com/Cockpit-HQ/Cockpit)
 
 See [Walkthrough](docs/walkthrough.md).
 
-### Disclosure & Acknowledgment
-
-An email reporting this vulnerability was sent to the Cockpit developers on October 30, 2026, following the project's [Security Policy](https://github.com/Cockpit-HQ/Cockpit/security).
-
-The issue was subsequently remediated by the developer. However, I was not credited or acknowledged as the vulnerability finder.
-
-Proof:
-
-![Evidence2](evidence/image9.png)
