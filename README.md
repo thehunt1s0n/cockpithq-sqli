@@ -11,7 +11,12 @@ The /system/tower/exec endpoint, reachable only to authenticated superadmin acco
 	• Endpoint: POST /system/tower/exec
 	• Access control: superadmin role required (confirmed by application access rules)
 	• Underlying command: tower system:fix-mongolite-collection-json <database> <collection>
-Injection point: the <collection> argument
+	• Injection point: the <collection> argument
+
+
+## Root Cause
+
+The <collection> argument receives no equivalent validation. It is passed into a SQL statement unescaped, allowing an attacker to break out of the intended collection-name context and inject arbitrary SQL via UNION SELECT, SQL comments (--), and inline comment tokens (/**/) used to avoid whitespace-based filtering.
 
 See [Walkthrough](docs/walkthrough.md).
 
