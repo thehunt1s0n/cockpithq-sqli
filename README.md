@@ -13,7 +13,7 @@ Evidence:
 
 ## Affected Components
 
-Affected version: ![v 2.14.1](https://github.com/Cockpit-HQ)
+Affected version: [v2.14.1](https://github.com/Cockpit-HQ)
 
 
 	• Endpoint: POST /system/tower/exec
